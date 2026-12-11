@@ -1,0 +1,20 @@
+{
+  "name": "promb",
+  "package": "promb",
+  "version": "1.0.0",
+  "title": "مكتبة promb للغة APL",
+  "description": "مكتبة promb للغة APL. كلمات عربية للغة APL تلف حزمة promb.",
+  "entry": "promb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "promb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "promb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-promb"
+}
